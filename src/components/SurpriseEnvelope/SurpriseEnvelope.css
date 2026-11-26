@@ -1,0 +1,200 @@
+.envelope-section {
+  padding: 4rem 0 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+.envelope-title {
+  font-family: var(--font-script);
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  background: linear-gradient(135deg, #FFB6C1, #E8B4B8, #C9A8E8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-align: center;
+}
+
+.envelope-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  width: 100%;
+  max-width: 500px;
+}
+
+.envelope {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  outline: none;
+}
+
+.env-body {
+  width: clamp(200px, 50vw, 300px);
+  height: clamp(130px, 33vw, 200px);
+  background: linear-gradient(135deg, #E8B4B8, #B76E79, #9B72CF);
+  border-radius: 8px;
+  position: relative;
+  box-shadow: 0 10px 40px rgba(183,110,121,0.4), 0 0 60px rgba(201,168,232,0.2);
+  overflow: visible;
+}
+
+.env-left-flap {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 0 0 clamp(65px,16.5vw,100px) clamp(100px,25vw,150px);
+  border-color: transparent transparent rgba(183,110,121,0.5) transparent;
+}
+
+.env-right-flap {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: clamp(65px,16.5vw,100px) 0 0 clamp(100px,25vw,150px);
+  border-color: transparent transparent transparent rgba(155,114,207,0.5);
+}
+
+.env-bottom-flap {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 50%;
+  background: rgba(0,0,0,0.05);
+  border-radius: 0 0 8px 8px;
+}
+
+.env-top-flap {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 60%;
+  background: linear-gradient(135deg, #C9A8E8, #9B72CF);
+  clip-path: polygon(0 0, 50% 100%, 100% 0);
+  transform-origin: top center;
+  transform: perspective(500px) rotateX(0deg);
+  transition: transform 0.8s cubic-bezier(0.34,1.56,0.64,1);
+  z-index: 2;
+  border-radius: 8px 8px 0 0;
+}
+
+.env-top-flap.flap-open {
+  transform: perspective(500px) rotateX(-180deg);
+}
+
+.env-flap-inner {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(255,255,255,0.1), transparent);
+  clip-path: polygon(0 0, 50% 100%, 100% 0);
+}
+
+.wax-seal {
+  position: absolute;
+  bottom: 30%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 50px;
+  height: 50px;
+  background: radial-gradient(circle, #B76E79, #8B4B55);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 15px rgba(183,110,121,0.5), 0 0 20px rgba(183,110,121,0.3);
+  z-index: 3;
+  border: 2px solid rgba(255,255,255,0.2);
+}
+
+.seal-letter {
+  font-family: var(--font-script);
+  font-size: 1.5rem;
+  color: #fff;
+  text-shadow: 0 1px 3px rgba(0,0,0,0.3);
+}
+
+.env-hint {
+  font-size: 0.85rem;
+  color: rgba(255,255,255,0.5);
+  font-family: var(--font-sans);
+  margin-top: 0.75rem;
+  letter-spacing: 0.08em;
+}
+
+/* Birthday Card */
+.birthday-card {
+  width: 100%;
+  padding: 2.5rem 2rem;
+  text-align: center;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.5), 0 0 40px rgba(183,110,121,0.2);
+}
+
+.card-deco-top, .card-deco-bottom {
+  display: flex;
+  justify-content: center;
+  gap: 0.8rem;
+  font-size: 1.3rem;
+  margin-bottom: 1.5rem;
+}
+.card-deco-bottom { margin-top: 1.5rem; margin-bottom: 0; }
+
+.card-heading {
+  font-family: var(--font-script);
+  font-size: clamp(1.5rem, 4vw, 2.2rem);
+  color: rgba(255,255,255,0.7);
+  margin-bottom: 0.3rem;
+}
+
+.card-name {
+  font-family: var(--font-script);
+  font-size: clamp(2rem, 5vw, 3rem);
+  background: linear-gradient(135deg, #FFD700, #E8B4B8, #C9A8E8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  filter: drop-shadow(0 0 10px rgba(255,215,0,0.4));
+}
+
+.card-divider {
+  width: 60%;
+  height: 1px;
+  background: linear-gradient(to right, transparent, rgba(255,255,255,0.2), transparent);
+  margin: 1.5rem auto;
+}
+
+.card-message {
+  font-family: var(--font-serif);
+  font-size: clamp(0.9rem, 2vw, 1.05rem);
+  color: rgba(255,255,255,0.8);
+  line-height: 1.9;
+  font-style: italic;
+}
+
+.card-sign {
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  color: rgba(255,255,255,0.6);
+}
+.card-sign span {
+  font-family: var(--font-script);
+  font-size: 1.8rem;
+  background: linear-gradient(135deg, #FFD700, #E8B4B8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  display: block;
+  margin-top: 0.3rem;
+}

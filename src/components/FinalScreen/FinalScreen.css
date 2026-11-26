@@ -1,0 +1,164 @@
+.final-screen {
+  position: relative;
+  min-height: 100vh;
+  background: radial-gradient(ellipse at center, #2D1B69 0%, #1A0A3D 50%, #0D0520 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: var(--section-pad) 1.5rem;
+}
+
+/* Fireworks canvas */
+.fireworks-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Confetti */
+.final-confetti {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 2;
+}
+.fc-piece {
+  position: absolute;
+  top: -20px;
+  animation: confetti-fall linear infinite;
+  border-radius: 2px;
+}
+
+/* Floating hearts */
+.final-hearts {
+  position: absolute;
+  bottom: 1rem;
+  left: 0;
+  right: 0;
+  height: 80px;
+  pointer-events: none;
+  z-index: 2;
+}
+.final-heart {
+  position: absolute;
+  font-size: 1.5rem;
+  filter: drop-shadow(0 0 10px rgba(255,100,100,0.6));
+}
+
+/* Main content */
+.final-content {
+  position: relative;
+  z-index: 10;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3rem;
+  max-width: 700px;
+  width: 100%;
+}
+
+/* Title block */
+.final-title-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.final-label {
+  font-size: 1.2rem;
+  color: var(--rose-gold-light);
+  letter-spacing: 0.5em;
+}
+
+.final-title {
+  font-family: var(--font-script);
+  font-size: clamp(2.5rem, 7vw, 5rem);
+  color: rgba(255,255,255,0.8);
+  text-shadow: 0 0 40px rgba(255,255,255,0.3);
+  line-height: 1;
+}
+
+.final-name {
+  font-family: var(--font-script);
+  font-size: clamp(3rem, 9vw, 6.5rem);
+  background: linear-gradient(135deg, #FFD700 0%, #FFB6C1 30%, #C9A8E8 60%, #FFD700 100%);
+  background-size: 200% 200%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: shimmer 3s linear infinite;
+  filter: drop-shadow(0 0 30px rgba(255,215,0,0.4));
+  line-height: 1.1;
+}
+
+/* Final Tamil */
+.final-tamil-wrap {
+  background: rgba(255,255,255,0.06);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: 20px;
+  padding: 2rem 2.5rem;
+  box-shadow: 0 0 40px rgba(183,110,121,0.2);
+  width: 100%;
+}
+
+.final-tamil {
+  font-family: var(--font-tamil);
+  font-size: clamp(1.1rem, 3vw, 1.5rem);
+  color: rgba(255,255,255,0.95);
+  line-height: 2;
+  text-shadow: 0 0 20px rgba(255,182,193,0.4);
+}
+
+.final-cursor {
+  display: inline-block;
+  width: 2px;
+  background: var(--rose-gold-light);
+  margin-left: 2px;
+  animation: twinkle 0.7s step-end infinite;
+  vertical-align: middle;
+  height: 1.3em;
+}
+
+/* Signature */
+.final-signature-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.final-divider {
+  width: 200px;
+  height: 1px;
+  background: linear-gradient(to right, transparent, var(--rose-gold), var(--lavender), var(--rose-gold), transparent);
+}
+
+.final-signature {
+  font-family: var(--font-script);
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  background: linear-gradient(135deg, #FFD700, #E8B4B8, #C9A8E8, #FFD700);
+  background-size: 200% 200%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: shimmer 4s linear infinite;
+  filter: drop-shadow(0 0 20px rgba(255,215,0,0.4));
+}
+
+.final-infinity {
+  font-size: 2.5rem;
+  filter: drop-shadow(0 0 15px rgba(201,168,232,0.6));
+}
+
+@media (max-width: 600px) {
+  .final-content { gap: 2rem; }
+  .final-tamil-wrap { padding: 1.5rem 1.2rem; }
+}

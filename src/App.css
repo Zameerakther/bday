@@ -1,0 +1,35 @@
+/* App wrapper */
+.app-root {
+  min-height: 100vh;
+  position: relative;
+  background: var(--grad-bg);
+}
+
+.main-wrapper {
+  min-height: 100vh;
+  position: relative;
+}
+
+/* Section headings */
+.section-heading {
+  font-family: var(--font-script);
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  text-align: center;
+  background: linear-gradient(135deg, #FFB6C1, #E8B4B8, #B76E79, #C9A8E8, #FFD700);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 3rem;
+  text-shadow: none;
+  filter: drop-shadow(0 0 20px rgba(183,110,121,0.5));
+}
+
+.interactions-section {
+  padding: var(--section-pad) 0;
+  min-height: 60vh;
+}
+
+.sparkle-divider {
+  margin: 0 auto;
+  max-width: 800px;
+}

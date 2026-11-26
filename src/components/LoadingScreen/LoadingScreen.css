@@ -1,0 +1,70 @@
+.loading-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: radial-gradient(ellipse at center, #2D1B69 0%, #1A0A3D 50%, #0D0520 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.loading-content {
+  text-align: center;
+  z-index: 2;
+  position: relative;
+}
+
+.loading-icon {
+  font-size: 5rem;
+  margin-bottom: 1.5rem;
+  display: block;
+  filter: drop-shadow(0 0 30px rgba(183,110,121,0.8));
+}
+
+.loading-title {
+  font-family: 'Great Vibes', cursive;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  background: linear-gradient(135deg, #FFB6C1, #E8B4B8, #B76E79, #C9A8E8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 2rem;
+}
+
+.loading-bar-wrap {
+  width: clamp(200px, 50vw, 400px);
+  height: 4px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 2px;
+  overflow: hidden;
+  margin: 0 auto 1.5rem;
+}
+
+.loading-bar {
+  height: 100%;
+  background: linear-gradient(90deg, #B76E79, #E8B4B8, #C9A8E8, #FFD700);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s linear infinite;
+  border-radius: 2px;
+  box-shadow: 0 0 10px rgba(183,110,121,0.6);
+}
+
+.loading-sub {
+  font-family: 'Inter', sans-serif;
+  color: rgba(255,255,255,0.6);
+  font-size: 0.9rem;
+  letter-spacing: 0.1em;
+}
+
+.loading-particles {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.load-particle {
+  position: absolute;
+  animation: floatUp linear infinite;
+  opacity: 0.4;
+}

@@ -1,0 +1,16 @@
+.floating-particles {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.fp-particle {
+  position: absolute;
+  bottom: -5%;
+  animation: floatUp linear infinite;
+  user-select: none;
+  pointer-events: none;
+  filter: drop-shadow(0 0 8px rgba(255,182,193,0.6));
+}
